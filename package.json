@@ -54,7 +54,7 @@
     "terser": "5.51.4",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "webpack": "5.114.4",
-    "webpack-cli": "7.3.4"
+    "webpack-cli": "8.0.0"
   },
   "engines": {
     "npm": "12.1.0"
